@@ -13,6 +13,7 @@
 
     <artifactId>langchain4j-http-client-spring-restclient</artifactId>
     <name>LangChain4j :: HTTP Client :: Spring RestClient</name>
+    <version>1.8.0-beta15-comment</version>
 
     <dependencies>
 
